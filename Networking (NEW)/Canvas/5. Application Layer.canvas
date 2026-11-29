@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"7632cab7c375007f","x":-660,"y":-420,"width":400,"height":400,"color":"5","type":"file","file":"Networking (NEW)/5. Application Layer (New)/1. HTTP/1. World Wide Web.md"},
+		{"id":"55fb95071d386f4b","x":-240,"y":-420,"width":400,"height":400,"color":"5","type":"file","file":"Networking (NEW)/5. Application Layer (New)/1. HTTP/2. HTTP Part 1.md"},
+		{"id":"ed487db30d9c46cc","x":180,"y":-420,"width":400,"height":400,"color":"5","type":"file","file":"Networking (NEW)/5. Application Layer (New)/1. HTTP/3. HTTP Part 2.md"}
+	],
+	"edges":[]
+}
